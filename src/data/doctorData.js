@@ -1,3 +1,5 @@
+const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
+
 export const doctorData = {
   name: "Dr. Arjun Malhotra",
   shortName: "Dr. Arjun Malhotra",
@@ -30,10 +32,10 @@ export const doctorData = {
     { label: "Facebook", href: "https://facebook.com" },
     { label: "YouTube", href: "https://youtube.com" },
   ],
-  portrait: "/images/doctor/portrait.jpg",
-  heroImage: "/images/treatments/sports.jpg",
-  aboutImage: "/images/doctor/portrait.jpg",
-  clinicImage: "/images/treatments/manual.jpg",
+  portrait: asset("/images/doctor/portrait.jpg"),
+  heroImage: asset("/images/treatments/sports.jpg"),
+  aboutImage: asset("/images/doctor/portrait.jpg"),
+  clinicImage: asset("/images/treatments/manual.jpg"),
   about: {
     eyebrow: "About the consultant",
     heading: "A practice built on one principle.",
@@ -57,19 +59,19 @@ export const doctorData = {
       label: "In clinic",
       title: "Clinical Physiotherapy",
       description: "One-to-one assessment and hands-on care at the Bengaluru clinic.",
-      image: "/images/treatments/manual.jpg",
+      image: asset("/images/treatments/manual.jpg"),
     },
     {
       label: "Recovery",
       title: "Exercise Rehabilitation",
       description: "Milestone-based strength and mobility work that continues beyond the first visit.",
-      image: "/images/gallery/exercise.jpg",
+      image: asset("/images/gallery/exercise.jpg"),
     },
     {
       label: "Education",
       title: "Clear Home Guidance",
       description: "Practical advice on posture, load, and daily habits so progress holds between sessions.",
-      image: "/images/gallery/rehab.jpg",
+      image: asset("/images/gallery/rehab.jpg"),
     },
   ],
   expertise: [
@@ -77,50 +79,50 @@ export const doctorData = {
       title: "Back Pain & Sciatica",
       description:
         "Assessment-led care for disc-related pain, sciatica, and stubborn low-back stiffness, using manual therapy and progressive loading.",
-      image: "/images/treatments/manual.jpg",
+      image: asset("/images/treatments/manual.jpg"),
     },
     {
       title: "Sports Injury Rehab",
       description:
         "Return-to-sport plans for sprains, overuse injuries, and post-ACL recovery, with strength and control restored in stages.",
-      image: "/images/treatments/sports.jpg",
+      image: asset("/images/treatments/sports.jpg"),
     },
     {
       title: "Post-Surgical Recovery",
       description:
         "Structured rehabilitation after knee, shoulder, and spine procedures, focused on range, strength, and confident movement.",
-      image: "/images/treatments/neuro.jpg",
+      image: asset("/images/treatments/neuro.jpg"),
     },
   ],
   treatments: [
     {
       title: "Manual Therapy",
       description: "Hands-on joint and soft-tissue techniques to ease pain and restore movement.",
-      image: "/images/treatments/manual.jpg",
+      image: asset("/images/treatments/manual.jpg"),
     },
     {
       title: "Spine & Posture Care",
       description: "Targeted work for neck strain, desk-related pain, and recurring postural overload.",
-      image: "/images/gallery/exercise.jpg",
+      image: asset("/images/gallery/exercise.jpg"),
     },
     {
       title: "Sports Conditioning",
       description: "Gym-to-field progressions that rebuild power, balance, and injury resilience.",
-      image: "/images/treatments/sports.jpg",
+      image: asset("/images/treatments/sports.jpg"),
     },
     {
       title: "Neuro & Balance Rehab",
       description: "Guided practice for coordination, gait, and confidence after neurological change.",
-      image: "/images/treatments/neuro.jpg",
+      image: asset("/images/treatments/neuro.jpg"),
     },
   ],
   gallery: [
-    { title: "Consultation", image: "/images/doctor/portrait.jpg" },
-    { title: "Manual therapy", image: "/images/treatments/manual.jpg" },
-    { title: "Rehab studio", image: "/images/gallery/exercise.jpg" },
-    { title: "Strength work", image: "/images/treatments/neuro.jpg" },
-    { title: "Sports rehab", image: "/images/treatments/sports.jpg" },
-    { title: "Recovery guidance", image: "/images/gallery/rehab.jpg" },
+    { title: "Consultation", image: asset("/images/doctor/portrait.jpg") },
+    { title: "Manual therapy", image: asset("/images/treatments/manual.jpg") },
+    { title: "Rehab studio", image: asset("/images/gallery/exercise.jpg") },
+    { title: "Strength work", image: asset("/images/treatments/neuro.jpg") },
+    { title: "Sports rehab", image: asset("/images/treatments/sports.jpg") },
+    { title: "Recovery guidance", image: asset("/images/gallery/rehab.jpg") },
   ],
   faqs: [
     {
