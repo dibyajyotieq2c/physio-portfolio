@@ -27,7 +27,7 @@ function Contact() {
               <li>
                 <span>WhatsApp</span>
                 <a href={doctorData.whatsappHref} target="_blank" rel="noreferrer">
-                  Message the clinic
+                  {doctorData.phone}
                 </a>
               </li>
               <li>

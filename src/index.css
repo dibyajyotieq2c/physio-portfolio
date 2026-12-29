@@ -402,6 +402,34 @@ section[id] {
   margin-top: 36px;
 }
 
+.specialty-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.specialty-head h2 {
+  margin-bottom: 0;
+}
+
+.specialty-toggle {
+  flex-shrink: 0;
+  margin-top: 28px;
+  border: 0;
+  background: transparent;
+  color: var(--teal);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.specialty-toggle:hover,
+.specialty-toggle:focus-visible {
+  color: var(--navy);
+}
+
 .pathway-card,
 .specialty-card,
 .contact__card,
@@ -759,12 +787,25 @@ section[id] {
   .footer__cta,
   .footer__grid,
   .pathway-grid,
-  .specialty-grid,
   .quote-grid,
   .stats__grid,
   .treatment-grid,
   .gallery-grid,
   .treatment-card {
+    grid-template-columns: 1fr;
+  }
+
+  .specialty-head {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .specialty-toggle {
+    align-self: flex-end;
+    margin-top: 0;
+  }
+
+  .specialty-grid {
     grid-template-columns: 1fr;
   }
 

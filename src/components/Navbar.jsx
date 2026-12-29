@@ -17,7 +17,7 @@ function Navbar() {
     <header className="navbar">
       <div className="container navbar__inner">
         <a className="navbar__brand" href="#home" onClick={closeMenu}>
-          <span className="navbar__mark">AM</span>
+          <span className="navbar__mark">SA</span>
           <span>
             <strong>{doctorData.shortName}</strong>
             <small>{doctorData.locationLabel}</small>
